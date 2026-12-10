@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rede Lhama | Servidor de Minecraft</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="toast" id="toast">IP copiado!</div>
+
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="logo-area">
+                <img src="logo.png" alt="Rede Lhama">
+                <div class="logo-text">REDE <span>LHAMA</span></div>
+            </a>
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="quem-somos.html">Quem somos</a>
+                <a href="cadastro.php">Cadastro</a>
+                <a href="consulta.php">Consulta</a>
+                <a href="atualizacao.php">Atualização</a>
+                <a href="exclusao.php">Exclusão</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <img src="banner.png" alt="Banner" class="banner">
+        <div class="hero-content">
+            <h1>Bem-vindo à <span>Rede Lhama</span></h1>
+            <p>Servidor Survival & RPG com sistemas únicos, bosses épicos e uma comunidade incrível.</p>
+            <button class="ip-btn" onclick="copyIP()">jogar.redelhama.com.br</button>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Features -->
+        <h2 class="section-title">O que temos no servidor</h2>
+        <p class="section-subtitle">Sistemas exclusivos feitos para você se divertir de verdade.</p>
+
+        <div class="grid" style="margin-bottom: 50px;">
+            <div class="feature-card">
+                <div class="icon">⚔️</div>
+                <h3>Sistema de Habilidades</h3>
+                <p>Evolua combate, mineração, farming e muito mais.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">🐉</div>
+                <h3>Bosses Épicos</h3>
+                <p>Enfrente chefes poderosos em dungeons temáticas.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">🌍</div>
+                <h3>Múltiplos Mundos</h3>
+                <p>Overworld, Nether e The End com teleporte rápido.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">📖</div>
+                <h3>Menu Guia</h3>
+                <p>Interface completa de ajuda e warps para todos.</p>
+            </div>
+        </div>
+
+        <!-- Spoilers -->
+        <h2 class="section-title">Spoilers do Servidor</h2>
+        <p class="section-subtitle">Confira algumas das funcionalidades exclusivas da Rede Lhama.</p>
+
+        <div class="grid">
+            <div class="card">
+                <img src="skills.png" alt="Sistema de Habilidades">
+                <div class="card-body">
+                    <h3>Sistema de Habilidades</h3>
+                    <p>Livro de skills completo. Evolua suas profissões e desbloqueie poderes únicos.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="boss.png" alt="Sistema de Bosses">
+                <div class="card-body">
+                    <h3>Sistema de Bosses</h3>
+                    <p>Chefes colossais com mecânicas únicas e drops raros esperando por você.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="guia.png" alt="Menu Guia">
+                <div class="card-body">
+                    <h3>Menu Guia</h3>
+                    <p>Warps públicos, informações do servidor e atalhos úteis em uma interface limpa.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="mundos.png" alt="Teleporte de Mundos">
+                <div class="card-body">
+                    <h3>Teleporte de Mundos</h3>
+                    <p>Acesso rápido ao Nether, Overworld e The End com apenas um clique.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Rede Lhama — Todos os direitos reservados</p>
+        <p style="margin-top: 6px;">Projeto acadêmico com operações CRUD • Não afiliado à Mojang/Microsoft</p>
+    </footer>
+
+    <script>
+        function copyIP() {
+            navigator.clipboard.writeText('jogar.redelhama.com.br').then(() => {
+                const t = document.getElementById('toast');
+                t.classList.add('show');
+                setTimeout(() => t.classList.remove('show'), 2000);
+            });
+        }
+    </script>
+</body>
+</html>
